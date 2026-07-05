@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Build files
+*.o
+*.out
+
+# xv6
+*.img
+
+# Logs
+*.log
+
+Thumbs.db
