@@ -58,7 +58,7 @@ xv6-process-management/
 
 ## 👩‍💻 Author
 
-**Beyzanur Arslan**
+**Tuğçe Kaya**
 
 Operating Systems Course Project
 
